@@ -3367,14 +3367,6 @@
   "org": "AWS"
 }
 {
-  "cdir": "1.178.86.0/24",
-  "city": "Jakarta",
-  "region": "Jawa",
-  "country": "Indonesia",
-  "loc": "-6.1754,106.8272",
-  "org": "AWS"
-}
-{
   "cdir": "3.2.98.0/24",
   "city": "Jakarta",
   "region": "Jawa",
@@ -15552,6 +15544,14 @@
 }
 {
   "cdir": "99.150.0.0/21",
+  "city": "Columbus",
+  "region": "Ohio",
+  "country": "United States",
+  "loc": "39.9623,-83.0007",
+  "org": "AWS"
+}
+{
+  "cdir": "103.14.4.0/23",
   "city": "Columbus",
   "region": "Ohio",
   "country": "United States",
