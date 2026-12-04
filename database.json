@@ -13591,6 +13591,14 @@
   "org": "AWS"
 }
 {
+  "cdir": "16.21.96.0/20",
+  "city": "Boardman",
+  "region": "Oregon",
+  "country": "United States",
+  "loc": "45.8399,-119.7006",
+  "org": "AWS"
+}
+{
   "cdir": "16.71.0.0/17",
   "city": "Boardman",
   "region": "Oregon",

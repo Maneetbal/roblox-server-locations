@@ -1,6 +1,6 @@
 AWS IP Ranges Associated with Roblox Servers
 ============================================
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 Argentina
 ---------
@@ -1762,6 +1762,7 @@ United States
   - 16.12.96.0/20 (AWS)
   - 16.12.112.0/21 (AWS)
   - 16.15.32.0/20 (AWS)
+  - 16.21.96.0/20 (AWS)
   - 16.71.0.0/17 (AWS)
   - 16.144.0.0/13 (AWS)
   - 16.144.0.0/32 (AWS, PINGABLE)
