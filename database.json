@@ -3367,6 +3367,14 @@
   "org": "AWS"
 }
 {
+  "cdir": "1.178.86.0/24",
+  "city": "Jakarta",
+  "region": "Jawa",
+  "country": "Indonesia",
+  "loc": "-6.1754,106.8272",
+  "org": "AWS"
+}
+{
   "cdir": "3.2.98.0/24",
   "city": "Jakarta",
   "region": "Jawa",
@@ -14288,6 +14296,14 @@
 }
 {
   "cdir": "64.113.192.0/22",
+  "city": "Boardman",
+  "region": "Oregon",
+  "country": "United States",
+  "loc": "45.8399,-119.7006",
+  "org": "AWS"
+}
+{
+  "cdir": "64.113.200.0/21",
   "city": "Boardman",
   "region": "Oregon",
   "country": "United States",
