@@ -1,6 +1,6 @@
 AWS IP Ranges Associated with Roblox Servers
 ============================================
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 Argentina
 ---------
