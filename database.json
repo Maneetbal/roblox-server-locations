@@ -2695,7 +2695,15 @@
   "org": "AWS"
 }
 {
-  "cdir": "15.248.200.64/30",
+  "cdir": "15.248.200.64/28",
+  "city": "Mumbai",
+  "region": "Maharashtra",
+  "country": "India",
+  "loc": "19.0550,72.8692",
+  "org": "AWS"
+}
+{
+  "cdir": "15.248.200.80/30",
   "city": "Mumbai",
   "region": "Maharashtra",
   "country": "India",
@@ -3368,6 +3376,14 @@
 }
 {
   "cdir": "1.178.19.0/24",
+  "city": "Jakarta",
+  "region": "Jawa",
+  "country": "Indonesia",
+  "loc": "-6.1754,106.8272",
+  "org": "AWS"
+}
+{
+  "cdir": "1.178.86.0/24",
   "city": "Jakarta",
   "region": "Jawa",
   "country": "Indonesia",
