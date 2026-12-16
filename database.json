@@ -1975,6 +1975,14 @@
   "org": "AWS"
 }
 {
+  "cdir": "69.107.13.192/28",
+  "city": "Frankfurt",
+  "region": "Hessen",
+  "country": "Germany",
+  "loc": "50.1106,8.6821",
+  "org": "AWS"
+}
+{
   "cdir": "99.77.136.0/24",
   "city": "Frankfurt",
   "region": "Hessen",
@@ -3855,6 +3863,14 @@
   "org": "AWS"
 }
 {
+  "cdir": "3.33.4.0/24",
+  "city": "Dublin",
+  "region": "Dublin 1",
+  "country": "Ireland",
+  "loc": "53.3494,-6.2606",
+  "org": "AWS"
+}
+{
   "cdir": "3.40.128.0/17",
   "city": "Dublin",
   "region": "Dublin 1",
@@ -4160,6 +4176,22 @@
 }
 {
   "cdir": "34.240.0.0/12",
+  "city": "Dublin",
+  "region": "Dublin 1",
+  "country": "Ireland",
+  "loc": "53.3494,-6.2606",
+  "org": "AWS"
+}
+{
+  "cdir": "35.34.107.0/24",
+  "city": "Dublin",
+  "region": "Dublin 1",
+  "country": "Ireland",
+  "loc": "53.3494,-6.2606",
+  "org": "AWS"
+}
+{
+  "cdir": "35.34.108.0/24",
   "city": "Dublin",
   "region": "Dublin 1",
   "country": "Ireland",
@@ -5024,6 +5056,14 @@
 }
 {
   "cdir": "69.107.13.128/28",
+  "city": "Dublin",
+  "region": "Dublin 1",
+  "country": "Ireland",
+  "loc": "53.3494,-6.2606",
+  "org": "AWS"
+}
+{
+  "cdir": "69.107.13.208/28",
   "city": "Dublin",
   "region": "Dublin 1",
   "country": "Ireland",
