@@ -1,6 +1,6 @@
 Combined Roblox and AWS Server IP Addresses
 ============================================
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 Argentina
 ---------
@@ -2057,7 +2057,6 @@ United States
   - 99.78.176.0/21 (AWS)
   - 99.78.216.0/22 (AWS)
   - 99.150.0.0/21 (AWS)
-  - 103.14.4.0/23 (AWS)
   - 104.255.57.0/32 (AWS)
   - 104.255.57.41/32 (AWS)
   - 104.255.57.164/30 (AWS)

@@ -15639,14 +15639,6 @@
   "org": "AWS"
 }
 {
-  "cdir": "103.14.4.0/23",
-  "city": "Columbus",
-  "region": "Ohio",
-  "country": "United States",
-  "loc": "39.9623,-83.0007",
-  "org": "AWS"
-}
-{
   "cdir": "104.255.57.0/32",
   "city": "Columbus",
   "region": "Ohio",
