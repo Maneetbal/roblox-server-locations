@@ -14327,6 +14327,14 @@
   "org": "AWS"
 }
 {
+  "cdir": "64.27.3.0/24",
+  "city": "Boardman",
+  "region": "Oregon",
+  "country": "United States",
+  "loc": "45.8399,-119.7006",
+  "org": "AWS"
+}
+{
   "cdir": "64.66.128.0/23",
   "city": "Boardman",
   "region": "Oregon",
